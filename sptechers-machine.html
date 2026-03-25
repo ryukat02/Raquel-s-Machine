@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raquel's Machine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <center>
+        <div class="containerInput">
+        <br>    
+        <span class="titulo">Conversor</span>
+        <span class="texto">Digite um número decimal:</span> 
+        
+        <input id="demo1" type="text">
+        <br>
+
+        <button onclick="converter()">Converter</button>
+        </div>
+        <br> 
+        <div class="borda-resultado">
+        <h3 class="titulo2">Resultados:</h3>
+
+        <div class="resultado-linha">
+        Octal: <span id="demo2"></span>
+        </div>
+        <br>
+        <div class="resultado-linha">
+        Hexadecimal: <span id="demo3"></span>
+        </div>
+        <br>
+        <div class="resultado-linha">
+        Binário: <span id="demo4"></span>
+        </div>
+        </div>
+        
+    </center>
+
+    <script>
+        function converter() {
+            var decimal = Number(demo1.value);
+
+            demo2.innerHTML = decimal.toString(8);
+            demo3.innerHTML = decimal.toString(16);
+            demo4.innerHTML = decimal.toString(2);
+        }
+    </script>
+    <img src="pochacco_render.png" class="bottom-right-img" alt="">
+</body>
+
+</html>
